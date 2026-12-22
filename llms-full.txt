@@ -2,7 +2,7 @@
 
 > EFC is Eric Caputo Jr., an R&B artist and studio owner from Massachusetts. Late-night, close-to-the-chest R&B: soft vocals, warm low end, and songs about love, distance and figuring yourself out. He co-owns Harmony House Studios, a recording studio in Topsfield, MA (https://harmonyhousesound.com).
 
-Booking, features, sync and press: harmonyhouse.contact@gmail.com, or the form at https://ericcaputo.com/press
+Booking, features, sync and press: harmonyhouse.contact@gmail.com, or the form at https://ericcaputo.com/industry
 
 ## Music
 
@@ -29,13 +29,15 @@ Booking, features, sync and press: harmonyhouse.contact@gmail.com, or the form a
 
 ## Pages
 
-- [Home](https://ericcaputo.com/): music, latest release, bio
-- [Industry](https://ericcaputo.com/press): booking, features, sync and press contact
+- [Home](https://ericcaputo.com/): latest release and links
+- [Music](https://ericcaputo.com/music): every release and feature, with previews
+- [About](https://ericcaputo.com/about): bio
+- [Industry](https://ericcaputo.com/industry): booking, features, sync and press contact
 - [Privacy & accessibility](https://ericcaputo.com/privacy)
 
 # Every page, in full
 
-## EFC
+## EFC (Eric Caputo) | R&B artist from Massachusetts
 https://ericcaputo.com/
 
 - Eric Caputo Jr.R&B · Massachusetts11 releases
@@ -111,8 +113,65 @@ Features
 Songs
 28
 
+## EFC music | Albums, EPs and singles
+https://ericcaputo.com/music
+
+### 02Music
+Tap a cover to play
+demos2.zip2026
+EP
+Get Me2026
+Single · with Sarmento
+SPEAK2026
+Single
+demos.zip2025
+EP
+hip2025
+Single
+atcha2025
+Single · with Jordyn Rilie
+Simple2025
+Single · with Syna Bambino
+Lost Time2025
+Album
+Earned It2025
+Single · with Murda B
+rangn2025
+Single · with Jreps & Chris Giovine
+home2025
+Single · with Jordyn Rilie
+
+### Featured on
+3 records
+HIDEMYFACE2026
+Matt Spin feat. EFC
+Just Tonight2025
+Sarmento feat. EFC
+Please and Thank You2023
+Kam The Leo feat. EFC
+
+Full songs onSpotify Apple Music YouTube Music Tidal Amazon Music
+30-second previews courtesy of Apple Music.
+
+## About EFC (Eric Caputo Jr.)
+https://ericcaputo.com/about
+
+### 03About
+Massachusetts
+
+EFC is Eric Caputo Jr., an R&B artist and studio owner from Massachusetts. His records are late-night and close to the chest: soft vocals, warm low end, and songs about love, distance and figuring yourself out.
+Since 2025 he has released the album Lost Time, the stripped-back demos.zip and demos2.zip EPs, and a run of singles with Jordyn Rilie, Sarmento, Syna Bambino and Murda B. He also features on records by Matt Spin, Sarmento and Kam The Leo.
+Releases
+11
+
+Features
+3
+
+Songs
+28
+
 ## Work with EFC | Booking, features, sync and press
-https://ericcaputo.com/press
+https://ericcaputo.com/industry
 
 - Booking · Features · Sync · Press
 
@@ -151,7 +210,7 @@ Social
 ## Privacy & accessibility | EFC
 https://ericcaputo.com/privacy
 
-Updated December 20, 2026
+Updated December 22, 2026
 
 ### Privacy & accessibility
 

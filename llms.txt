@@ -2,7 +2,7 @@
 
 > EFC is Eric Caputo Jr., an R&B artist and studio owner from Massachusetts. Late-night, close-to-the-chest R&B: soft vocals, warm low end, and songs about love, distance and figuring yourself out. He co-owns Harmony House Studios, a recording studio in Topsfield, MA (https://harmonyhousesound.com).
 
-Booking, features, sync and press: harmonyhouse.contact@gmail.com, or the form at https://ericcaputo.com/press
+Booking, features, sync and press: harmonyhouse.contact@gmail.com, or the form at https://ericcaputo.com/industry
 
 ## Music
 
@@ -29,6 +29,8 @@ Booking, features, sync and press: harmonyhouse.contact@gmail.com, or the form a
 
 ## Pages
 
-- [Home](https://ericcaputo.com/): music, latest release, bio
-- [Industry](https://ericcaputo.com/press): booking, features, sync and press contact
+- [Home](https://ericcaputo.com/): latest release and links
+- [Music](https://ericcaputo.com/music): every release and feature, with previews
+- [About](https://ericcaputo.com/about): bio
+- [Industry](https://ericcaputo.com/industry): booking, features, sync and press contact
 - [Privacy & accessibility](https://ericcaputo.com/privacy)
