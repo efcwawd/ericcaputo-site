@@ -49,7 +49,7 @@ New music, out now.
 New EP — demos2.zip
 Play demos2.zip Spotify
 
-### 01Latest
+### Latest
 EP · 2026
 
 ### demos2.zip
@@ -62,7 +62,7 @@ Five songs, straight from the hard drive.
 - 05back2youPlay
 Spotify Apple Music YouTube Music Tidal Amazon Music
 
-### 02Music
+### Music
 Tap a cover to play
 demos2.zip2026
 EP
@@ -99,7 +99,7 @@ Kam The Leo feat. EFC
 Full songs onSpotify Apple Music YouTube Music Tidal Amazon Music
 30-second previews courtesy of Apple Music.
 
-### 03About
+### About
 Massachusetts
 
 EFC is Eric Caputo Jr., an R&B artist and studio owner from Massachusetts. He makes R&B with soft vocals, warm low end, and songs about love, distance and figuring yourself out.
@@ -116,7 +116,7 @@ Songs
 ## EFC music | Albums, EPs and singles
 https://ericcaputo.com/music
 
-### 02Music
+### Music
 Tap a cover to play
 demos2.zip2026
 EP
@@ -156,7 +156,7 @@ Full songs onSpotify Apple Music YouTube Music Tidal Amazon Music
 ## About EFC (Eric Caputo Jr.)
 https://ericcaputo.com/about
 
-### 03About
+### About
 Massachusetts
 
 EFC is Eric Caputo Jr., an R&B artist and studio owner from Massachusetts. He makes R&B with soft vocals, warm low end, and songs about love, distance and figuring yourself out.
@@ -173,9 +173,8 @@ Songs
 ## Work with EFC | Booking, features, sync and press
 https://ericcaputo.com/industry
 
-- Booking · Features · Sync · Press
-
 ### Work with EFC.
+Booking, features, sync and press.
 
 ### Get in touch
 Name Email
@@ -210,9 +209,8 @@ Social
 ## Privacy & accessibility | EFC
 https://ericcaputo.com/privacy
 
-Updated December 22, 2026
-
 ### Privacy & accessibility
+Updated December 22, 2026
 
 ### The short version
 This site doesn't use cookies, analytics, ads or tracking pixels, and it doesn't keep any information about you.
