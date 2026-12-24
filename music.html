@@ -2,6 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <!-- Browser protections. GitHub Pages can't send these as headers, so they live here.
+         Only this site and Apple's song previews may load. Add a host here before loading
+         a new outside script, font, image or audio source, or the browser will block it. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' blob: https://audio-ssl.itunes.apple.com; connect-src 'self' blob: data:; worker-src 'self' blob:; frame-src 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>EFC music | Albums, EPs and singles</title>
     <meta name="description" content="Every EFC release: Lost Time, demos.zip, demos2.zip, and singles with Jordyn Rilie, Sarmento, Syna Bambino and Murda B." />
